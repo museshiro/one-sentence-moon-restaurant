@@ -1,0 +1,1 @@
+{"description":"Writes a one-sentence restaurant review of the Moon to /output/entry.txt","license":"MIT","name":"one-sentence-moon-restaurant","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
